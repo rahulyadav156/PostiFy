@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Post</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex items-center justify-center min-h-screen">
+  <div class="bg-gray-800 p-8 rounded-lg shadow-lg w-96">
+    <h1 class="text-2xl font-bold mb-4">✏️ Edit Post</h1>
+    <form action="/update/<%= post._id %>" method="POST" class="space-y-4">
+      <textarea name="content" class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600" rows="3" required><%= post.content %></textarea>
+      <button type="submit" class="w-full py-2 bg-yellow-500 hover:bg-yellow-600 rounded-lg">Update</button>
+    </form>
+    <a href="/profile" class="block text-center text-gray-400 mt-3">⬅ Back to Profile</a>
+  </div>
+</body>
+</html>
